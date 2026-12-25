@@ -1,0 +1,16 @@
+{
+ "name":"(جديد) طيب 22",
+ "short_name":"(جديد) طيب 22",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F7F5EF",
+ "theme_color": "#0F5132",
+ "lang": "ar",
+ "dir": "rtl",
+ "description": "طيب 22 — مبيعات وشرا ومخزون ومصروفات وتقارير ومحاسبة مزدوجة القيد.",
+ "icons": [
+  {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+  {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+ ]
+}
